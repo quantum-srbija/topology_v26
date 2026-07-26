@@ -251,7 +251,7 @@ ivica: 1605288
 L0 λ_min/λ_max: -6.636761e-12 / 1.186841e+03
 Dirac eigh: preskočen (dim=1608238 > 4000)
 D² blokovi: L0 = BBᵀ (već), L1 = BᵀB (preskočen ako m veliko)
-next_loto: [4, 18, 20, 27, 30, 32, 36]
+next_loto: [4, x, 20, y, 30, z, 36]
 
 ================================
 PLUS: loto7_4656_k59_loto_plus_1706.csv
@@ -264,5 +264,5 @@ ivica: 536740
 L0 λ_min/λ_max: 6.553153e-13 / 7.069556e+02
 Dirac eigh: preskočen (dim=538446 > 4000)
 D² blokovi: L0 = BBᵀ (već), L1 = BᵀB (preskočen ako m veliko)
-next_plus: [12, 15, 17, 22, 25, 32, 34]
+next_plus: [12, x, 17, y, 25, z, 34]
 """
